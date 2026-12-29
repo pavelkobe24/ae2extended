@@ -1,0 +1,46 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+issueTrackerURL="https://github.com/example/ae2extended/issues"
+
+[[mods]]
+modId="ae2ext"
+version="${file.jarVersion}"
+displayName="AE2 Extended Cells"
+description='''
+Addon for Applied Energistics 2 (1.21.1 NeoForge).
+- Item storage cells with 127 types
+- Fluid storage cells with 36 types
+- Crafting: cell housing + 2 storage components
+- New 512k and 1024k storage components, cells and crafting storage
+- Quartz Crystalizer: processes budding quartz into quartz clusters and blocks using energy
+'''
+authors="AE2 Extended"
+
+[[dependencies.ae2ext]]
+    modId="neoforge"
+    type="REQUIRED"
+    versionRange="[21.1.169,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ae2ext]]
+    modId="minecraft"
+    type="REQUIRED"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ae2ext]]
+    modId="ae2"
+    type="REQUIRED"
+    versionRange="[19.2.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.ae2ext]]
+    modId="jei"
+    type="OPTIONAL"
+    versionRange="[19.21.0,)"
+    ordering="NONE"
+    side="CLIENT"

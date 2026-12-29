@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ae2:item_cell_housing"
+    },
+    {
+      "tag": "ae2ext:cell_components/256k"
+    },
+    {
+      "tag": "ae2ext:cell_components/1k"
+    },
+    {
+      "tag": "ae2ext:cell_components/1k"
+    },
+    {
+      "item": "ae2:engineering_processor"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2ext:item_storage_cell_256k"
+  }
+}

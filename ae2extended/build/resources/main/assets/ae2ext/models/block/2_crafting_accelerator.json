@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ae2ext:block/crafting/2_crafting_accelerator",
+    "particle": "ae2ext:block/crafting/2_crafting_accelerator"
+  }
+}

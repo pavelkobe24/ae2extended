@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ae2ext:quartz_crystalizer",
+    "ae2ext:1024k_crafting_storage",
+    "ae2ext:8_crafting_accelerator",
+    "ae2ext:4_crafting_accelerator",
+    "ae2ext:2_crafting_accelerator"
+  ]
+}

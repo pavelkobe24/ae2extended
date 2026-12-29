@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "ae2:quartz_glass"
+    },
+    "b": {
+      "item": "ae2:engineering_processor"
+    },
+    "c": {
+      "item": "ae2:fluix_block"
+    },
+    "d": {
+      "tag": "c:ingots/iron"
+    },
+    "e": {
+      "item": "ae2:energy_acceptor"
+    }
+  },
+  "pattern": [
+    "aba",
+    "cec",
+    "ddd"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2ext:quartz_crystalizer"
+  }
+}

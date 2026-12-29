@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [{ "item": "ae2ext:cell_component_64k" }],
+  "result": { "id": "ae2:cell_component_64k", "count": 1 }
+}

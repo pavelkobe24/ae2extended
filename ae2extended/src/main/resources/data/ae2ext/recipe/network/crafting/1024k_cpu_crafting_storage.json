@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "ae2:crafting_unit" },
+    { "item": "ae2ext:cell_component_1024k" }
+  ],
+  "result": { "count": 1, "id": "ae2ext:1024k_crafting_storage" }
+}

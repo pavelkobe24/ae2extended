@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "ae2ext:block/quartz_crystalizer_top",
+    "bottom": "ae2ext:block/quartz_crystalizer_bottom",
+    "side": "ae2ext:block/quartz_crystalizer_side"
+  }
+}

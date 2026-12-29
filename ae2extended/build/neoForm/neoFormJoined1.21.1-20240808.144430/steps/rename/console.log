@@ -1,0 +1,8 @@
+JVM Args:          
+Run Args:          "--input", "C:\Users\ved27\Downloads\mincraftmod\ae2extended\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\merge\output.jar", "--output", "C:\Users\ved27\Downloads\mincraftmod\ae2extended\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\rename\output.jar", "--map", "C:\Users\ved27\Downloads\mincraftmod\ae2extended\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\mergeMappings\output.tsrg", "--cfg", "C:\Users\ved27\Downloads\mincraftmod\ae2extended\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\listLibraries\libraries.txt", "--ann-fix", "--ids-fix", "--src-fix", "--record-fix", "--unfinal-params"
+JVM:               C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin\java.exe
+Classpath:         C:\Users\ved27\.gradle\caches\modules-2\files-2.1\net.neoforged\AutoRenamingTool\2.0.3\d9890c71b4366f886c2b1006782043a6a6816eb6\AutoRenamingTool-2.0.3-all.jar
+Working Dir:       C:\Users\ved27\Downloads\mincraftmod\ae2extended\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\rename
+Main Class:        net.neoforged.art.Main
+Program log file:  C:\Users\ved27\Downloads\mincraftmod\ae2extended\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\rename\log.log
+Output file:       C:\Users\ved27\Downloads\mincraftmod\ae2extended\build\neoForm\neoFormJoined1.21.1-20240808.144430\steps\rename\output.jar
